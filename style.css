@@ -232,3 +232,19 @@ a.more,button.more{display:inline-flex;align-items:center;min-height:44px}
 .prose tr:nth-child(even) td{background:#f8faff}
 
 footer .soc{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}footer .soc span{font-size:13px;color:#fff}footer .soc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff}footer .soc a:hover{background:var(--gold);color:#0f1a30}
+/* polish-v1 */
+footer .soc{gap:12px}
+footer .soc a{width:38px;height:38px;color:#fff;transition:transform .15s ease,box-shadow .15s ease}
+footer .soc a svg{width:20px;height:20px}
+footer .soc a.gb{background:#fff;color:#ea4335}
+footer .soc a.yt{background:#ff0000}
+footer .soc a.fb{background:#1877f2}
+footer .soc a.gb:hover{background:#fff;color:#ea4335;transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+footer .soc a.yt:hover{background:#ff0000;color:#fff;transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+footer .soc a.fb:hover{background:#1877f2;color:#fff;transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.wa{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#25d366,#128c7e);border:2px solid rgba(255,255,255,.9);box-shadow:0 8px 22px rgba(18,140,126,.45);letter-spacing:.2px;transition:transform .15s ease,box-shadow .15s ease}
+.wa::before{content:"";flex:none;width:24px;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5.05-1.6A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .95.98-2.9-.2-.3a8.2 8.2 0 1 1 6.72 3.58Zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.08-.4-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.76-1.85-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.3-.23.25-.86.85-.86 2.07s.88 2.4 1 2.57c.12.16 1.74 2.65 4.2 3.72 1.55.67 2.15.73 2.93.62.47-.07 1.46-.6 1.66-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.wa:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,140,126,.55)}
+@media (prefers-reduced-motion:no-preference){.wa{animation:waPulse 2.6s ease-out infinite}}
+@keyframes waPulse{0%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 0 rgba(37,211,102,0)}}
+@media (max-width:480px){.wa{padding:12px;width:52px;height:52px;justify-content:center;gap:0}.wa span{display:none}}

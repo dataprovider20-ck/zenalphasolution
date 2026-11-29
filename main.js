@@ -1,3 +1,31 @@
+/* Form validation: India 10-digit mobile; international numbers allowed with a country code (or on non-India pages) */
+(function(){
+var foreignPage=!/^en$/i.test(document.documentElement.lang||'en');
+window.zenPhoneCheck=function(v){
+v=(v||'').trim();var d=v.replace(/[\s().-]/g,'');
+if(!/^\+?\d+$/.test(d))return 'Please enter a valid phone number using digits only.';
+var m=d.match(/^(?:\+91|0091|91|0)?([6-9]\d{9})$/);
+if(m)return '';
+if(/^(\+|00)(?!91)\d{8,15}$/.test(d)&&d.replace(/^(\+|00)/,'').length<=15)return '';
+if(foreignPage&&/^\d{7,15}$/.test(d.replace(/^0+/,'')))return '';
+if(foreignPage)return 'Please enter a valid phone number, starting with your country code, like +44.';
+if(/^(\+91|0091|91)/.test(d)||d.length===10||d.length<10)return 'Please enter a valid 10-digit Indian mobile number (for example 7753871491). For other countries, start with your country code, like +44.';
+return 'Please enter a valid phone number. For other countries, start with your country code, like +44.';
+};
+function wire(f){
+var n=f.querySelector('input[name=name]'),ph=f.querySelector('input[name=phone]'),em=f.querySelector('input[name=email]');
+function chk(){
+if(n){n.setCustomValidity(n.value.trim()?'':'Please enter your name.')}
+if(em){em.setCustomValidity(em.validity.valueMissing||!em.value.trim()?'Please fill your email first.':(em.validity.typeMismatch?'Please enter a valid email address, like name@company.com.':''))}
+if(ph){ph.setCustomValidity(ph.value.trim()?window.zenPhoneCheck(ph.value):'Please fill your phone number.')}
+}
+['input','change','blur'].forEach(function(ev){f.addEventListener(ev,chk,true)});
+f.addEventListener('submit',chk,true);
+f.addEventListener('invalid',function(e){chk()},true);
+chk();
+}
+document.querySelectorAll('form[data-ajax]').forEach(wire);
+})();
 
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
@@ -64,7 +92,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')box.classLis
 box.querySelector('form').addEventListener('submit',function(e){
  e.preventDefault();var t=inp.value.trim();if(!t)return;inp.value='';msg(t,'me');
  if(step==='name'){d.name=t.slice(0,60);step='phone';return bot("Thanks "+d.name+". What is your phone number?")}
- if(step==='phone'){if(!/^[+\d][\d\s-]{7,14}$/.test(t)){return bot("Please enter a valid phone number, for example 7753871491.")}d.phone=t;step=null;return send()}
+ if(step==='phone'){var pe=window.zenPhoneCheck?window.zenPhoneCheck(t):'';if(pe){return bot(pe)}d.phone=t;step=null;return send()}
  answer(t)});
 })();
 
