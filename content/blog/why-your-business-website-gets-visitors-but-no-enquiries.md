@@ -43,7 +43,7 @@ Most visitors are on a phone. If the phone number is plain text in the footer, t
 
 People hesitate to contact a business they cannot verify.
 
-**Fix:** Show your full address with a map link, working hours, a landline or mobile number, real photos of your premises or work, and your name. If you have genuine customer reviews, link to your Google Business Profile rather than inventing quotes. Add your policy pages, as our [guide to legal pages](legal-pages-every-indian-business-website-needs-privacy-terms-refund.html) explains.
+**Fix:** Show your full address with a map link, working hours, a landline or mobile number, real photos of your premises or work, and your name. If you have genuine customer reviews, link to your Google Business Profile rather than inventing quotes. Add your privacy policy and terms pages in the footer.
 
 ## Fix 5: Reduce the effort of the form
 

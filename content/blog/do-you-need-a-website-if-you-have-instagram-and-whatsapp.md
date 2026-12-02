@@ -78,7 +78,7 @@ Keep it small and clear:
 - Your full address, a map link, timings and phone number.
 - A WhatsApp button and a short enquiry form.
 - A few real photos of your work or premises.
-- Basic pages for [privacy and terms](legal-pages-every-indian-business-website-needs-privacy-terms-refund.html).
+- A privacy policy and terms page, linked in the footer.
 
 Fast loading matters too, especially on mobile data. Read why [small business websites load slowly](why-your-small-business-website-loads-slowly-images-fonts-and-scripts.html) before you approve a design full of heavy images.
 
