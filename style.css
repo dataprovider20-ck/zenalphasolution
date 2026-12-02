@@ -248,3 +248,6 @@ footer .soc a.fb:hover{background:#1877f2;color:#fff;transform:translateY(-3px);
 @media (prefers-reduced-motion:no-preference){.wa{animation:waPulse 2.6s ease-out infinite}}
 @keyframes waPulse{0%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 8px 22px rgba(18,140,126,.45),0 0 0 0 rgba(37,211,102,0)}}
 @media (max-width:480px){.wa{padding:12px;width:52px;height:52px;justify-content:center;gap:0}.wa span{display:none}}
+
+/* blog code wrap */
+.prose code{word-break:break-all;overflow-wrap:anywhere;white-space:normal;background:#eef3fb;padding:2px 6px;border-radius:6px;font-size:.92em}
