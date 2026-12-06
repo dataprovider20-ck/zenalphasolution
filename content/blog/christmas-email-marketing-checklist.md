@@ -1,9 +1,9 @@
 ---
-title: "Christmas Email Marketing Checklist: Getting Holiday Campaigns Into the Inbox"
-seo_title: "Christmas Email Marketing Checklist for Businesses"
-description: "A practical Christmas email marketing checklist: list preparation, sending volume, timing across UK and US time zones, subject lines and post-Christmas emails."
+title: "Christmas Marketing Checklist: Email Campaigns That Reach the Inbox"
+seo_title: "Christmas Marketing Checklist: Email Campaigns for Businesses"
+description: "A practical Christmas marketing checklist for email: list preparation, sending volume, UK and US timing, subject lines, a one-page summary and post-Christmas emails."
 date: 2026-11-11
-updated: 2026-11-25
+updated: 2026-12-06
 image: images/bulk-email-2.webp
 image_alt: "Laptop showing a holiday email campaign being scheduled"
 summary: "A step-by-step checklist for planning Christmas email campaigns that reach the inbox, from list preparation to January follow-ups."
@@ -112,6 +112,39 @@ These emails often get good engagement because they help people with something t
 
 Note which subject lines, segments and send times performed best, and which emails caused unsubscribes. That record makes next year's planning much easier.
 
+## The one-page Christmas marketing checklist
+
+If you only have a few minutes, use this short version. It covers email first and then the other channels that support it. Print it or paste it into your team chat, and tick items off as you go.
+
+**Email**
+
+- SPF, DKIM and DMARC pass on a test message.
+- The list is cleaned, with bounced and long-inactive addresses removed.
+- Your key dates are written down, including last-order dates by country.
+- Each segment has a planned number of emails, and you will stick to it.
+- Subject lines are clear and honest, and the unsubscribe link is easy to find.
+- Every email has been tested on a phone and a computer, and every code works.
+
+**Website**
+
+- The page your emails link to loads quickly on mobile data.
+- Holiday opening hours and delivery cut-offs are visible without scrolling.
+- The contact form and checkout have been tested end to end.
+
+**Google and social**
+
+- Special holiday hours are set on your Google Business Profile.
+- Social posts use the same dates and wording as your emails.
+
+**After Christmas**
+
+- January emails are drafted: returns, exchanges and a short thank-you.
+- You have a note of which subject lines and segments worked best.
+
+### How to use the checklist in a small team
+
+Give each section to one named person, and agree a date for each. Email and website tasks depend on each other: there is no point sending a campaign if the landing page is slow or the discount code fails. Do a short check together a few days before your first big send, then again before your last-order reminder.
+
 ## Email and messaging together
 
 For customers in India, bulk SMS and WhatsApp can carry time-sensitive messages such as delivery updates, while email handles the fuller story. Our guide on [WhatsApp and email marketing for customer retention](whatsapp-and-email-marketing-customer-retention.html) covers how to combine them.
@@ -132,6 +165,12 @@ Be careful. Messages to disengaged contacts can hurt your sender reputation. Try
 
 ### Can I combine email with SMS or WhatsApp at Christmas?
 Yes, if each person has agreed to hear from you on that channel. See our [bulk email](bulk-email.html), [bulk SMS](bulk-sms.html) and [bulk WhatsApp](bulk-whatsapp.html) services, and read the consent rules in our guide to [SMS marketing rules in the UK and US](sms-marketing-rules-uk-us-consent-opt-out-10dlc.html).
+
+### What is the simplest Christmas marketing plan for a small business?
+Choose one clear offer, set your key dates, send a small number of well-timed emails to people who agreed to hear from you, and make sure the page they land on works well on a phone. Add Google holiday hours and one or two social posts that match. A simple plan done well beats a complicated one done late.
+
+### Which Christmas marketing tasks should I do first?
+Start with the ones that other tasks depend on: authentication for your email domain, a cleaned list, your key dates and a fast landing page. Subject lines and design come after those are in place.
 
 ## Need a hand before the rush?
 

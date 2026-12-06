@@ -1,9 +1,9 @@
 ---
 title: "Christmas SEO for Small Businesses: A Practical Checklist for the UK, US and Ireland"
-seo_title: "Christmas SEO Checklist for Small Businesses (UK, US, Ireland)"
-description: "Christmas SEO checklist for small businesses in the UK, US and Ireland: holiday hours, seasonal landing pages, local search, mobile speed and January planning."
+seo_title: "Christmas SEO Checklist for Small Business: UK, US and Ireland"
+description: "Christmas SEO checklist for small business: holiday hours, a seasonal landing page, local search, mobile speed, a one-week action plan and January follow-up."
 date: 2026-11-13
-updated: 2026-11-25
+updated: 2026-12-06
 image: images/seo-ppc-2.webp
 image_alt: "Small business owner reviewing holiday search traffic on a laptop"
 summary: "How small businesses in the UK, US and Ireland can get found on Google during the Christmas season, from holiday hours and seasonal pages to local search and January planning."
@@ -109,6 +109,26 @@ You cannot improve what you do not measure. At minimum:
 - In **Google Analytics**, track enquiries, calls and WhatsApp clicks, not just visits.
 - Note your best and worst days. That record makes next year's planning much easier.
 
+## A one-week plan if you are starting in December
+
+If you have not started yet, do not try to do everything. Work through this order, and expect to need an hour or two per day.
+
+**Day 1: Google listing.** Set special hours for every holiday date, confirm your phone number and add one recent photo.
+
+**Day 2: Seasonal page.** Create or refresh one page for your Christmas offer, with dates, prices where you can and a clear contact action.
+
+**Day 3: Questions and answers.** Add a short FAQ covering opening hours, delivery cut-offs, vouchers and returns.
+
+**Day 4: Phone test.** Open the page on mobile data, fix anything slow and test your form or booking button.
+
+**Day 5: Links.** Link to the page from your homepage, your emails and your social profiles, and add a Google Business Profile post.
+
+**Day 6: Tracking.** Check Search Console for the terms that bring impressions, and set up a way to count calls and WhatsApp clicks.
+
+**Day 7: Review.** Fix what you missed, note what you learned and put January updates in your calendar.
+
+This will not push you to the top for broad searches against large retailers. It will make sure that a nearby customer who is ready to buy finds the right hours and the right answer on your page.
+
 ## After Christmas: do not switch everything off
 
 The days after Christmas are busy in their own way. People search for returns, exchanges, January sales and "how to use" guides for gifts they received. Update your seasonal page with:
@@ -139,6 +159,12 @@ They do not directly raise rankings, but they send visitors to your pages and ca
 
 ### Does Christmas SEO matter if I do not sell products?
 Yes. Service businesses still get searches such as "open on Christmas Eve" or "gift vouchers". Even a short, accurate page about your holiday hours and booking deadlines can win those local searches.
+
+### What is the first thing to do for Christmas SEO?
+Set your holiday hours on Google Business Profile. It is free, quick and affects the searches that matter most in December, such as "open today" and "open on Christmas Eve".
+
+### How long does Christmas SEO take to work?
+Listing changes can show within days, while new pages usually need a few weeks to be found. If you are starting in December, aim for local, specific searches and use the season to build a page you can keep improving next year.
 
 ## Need help with Christmas SEO?
 
