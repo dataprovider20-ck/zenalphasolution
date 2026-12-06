@@ -87,7 +87,7 @@ Launching is the start of the work. In the first month:
 - Review your analytics to find the pages people visit and where they leave.
 - Fix broken links and slow pages as you find them.
 - Publish helpful content regularly, such as a new guide or an answer to a common customer question.
-- Ask satisfied customers for genuine reviews and testimonials.
+- Ask your customers, all of them in the same way, for genuine reviews and testimonials.
 
 Search results take time to build, and nobody can honestly promise a ranking on a certain date. A well-built site, useful content and steady improvement are what produce results over the months that follow.
 

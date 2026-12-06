@@ -100,6 +100,11 @@ If you are happy with your volume and your customers already know you, you may n
 ### Is a free website builder or a link-in-bio page enough?
 A link-in-bio page is a good stopgap. A proper website on your own domain gives you more control, more room for service pages and a stronger chance of appearing in search.
 
+## Keep reading
+
+- [How to get more Google reviews](how-to-get-more-google-reviews-for-your-business-india.html)
+- [Domain, hosting and business email basics](domain-hosting-and-business-email-basics-for-indian-businesses.html)
+
 ## Where we can help
 
 We build simple, fast websites for small businesses in India, starting at Rs 7,500. See our [website development service](website-development.html), or look at our page for [local shops in West Delhi](website-for-local-shops-in-west-delhi.html) to see how a local business page is laid out. If you want to talk it through, [contact us](contact.html) and we will give you an honest view, including when you do not need a website yet.

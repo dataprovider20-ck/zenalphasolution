@@ -143,6 +143,11 @@ Only if you can answer promptly. A chatbot that collects a name and phone number
 ### Do I need a redesign?
 Often not. Most of the fixes above are changes to text, buttons and forms.
 
+## Keep reading
+
+- [How to get more Google reviews](how-to-get-more-google-reviews-for-your-business-india.html)
+- [Do you need a website if you have Instagram and WhatsApp?](do-you-need-a-website-if-you-have-instagram-and-whatsapp.html)
+
 ## Where we can help
 
 We build simple, fast websites for local businesses in India, starting at Rs 7,500, with clear calls to action, a WhatsApp button and forms that are tested before launch. If your site gets visitors but no enquiries, we can review it with you. Read about our [website development service](website-development.html), or look at our page for [local shops in West Delhi](website-for-local-shops-in-west-delhi.html). You can also [contact us](contact.html) for an honest review.

@@ -76,12 +76,12 @@ Once verified, fill in the rest. Complete profiles look more trustworthy to cust
 Reviews influence both your ranking and whether a customer picks you over the next listing. Getting them is mostly about remembering to ask.
 
 1. Copy your review link from the profile dashboard.
-2. After a job is finished and the customer is happy, send the link on WhatsApp with a short thank-you message.
+2. After a job is finished, send every customer the link on WhatsApp with a short thank-you message. Ask everyone in the same way.
 3. Make it easy: one link, one line of request, no long instructions.
 
 Some things are not allowed and can get your reviews removed or your profile restricted: paying for reviews, offering discounts in exchange for them, writing them yourself, asking staff or family to post them, or asking only happy customers while filtering out others.
 
-Reply to every review, good and bad. For a negative one, stay calm, apologise for the experience, and offer to fix it offline. Future customers read your reply more closely than the complaint.
+Reply to every review, good and bad. For a negative one, stay calm, apologise for the experience, and offer to fix it offline. Future customers read your reply more closely than the complaint. For a fuller plan, with sample messages and a 30-day routine, read our guide on [how to get more Google reviews](how-to-get-more-google-reviews-for-your-business-india.html).
 
 ## Step 9: Keep your details consistent
 

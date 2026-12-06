@@ -122,6 +122,11 @@ Open the live links, check the pages on your phone, and ask what the developer d
 ### Can I change developers later?
 Yes, if you own your domain, hosting and files. That is why these points matter on day one.
 
+## Keep reading
+
+- [Domain, hosting and business email basics](domain-hosting-and-business-email-basics-for-indian-businesses.html)
+- [Why a website gets visitors but no enquiries](why-your-business-website-gets-visitors-but-no-enquiries.html)
+
 ## Where we can help
 
 We build simple, fast websites for small businesses in India, starting at Rs 7,500, with a written scope and your own domain and hosting. Read our [website development service](website-development.html), or [contact us](contact.html) and ask us any of the twelve questions above. We would rather you ask.

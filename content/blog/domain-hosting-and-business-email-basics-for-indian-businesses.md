@@ -138,6 +138,11 @@ For a small informational website, often yes, if it is fast and backed up. Check
 ### Do I need business email if I have Gmail?
 It is not compulsory, but a custom address builds trust and keeps your messages under your own domain.
 
+## Keep reading
+
+- [Do you need a website if you have Instagram and WhatsApp?](do-you-need-a-website-if-you-have-instagram-and-whatsapp.html)
+- [How to check a web developer before you pay](how-to-check-a-web-developer-or-agency-before-you-pay-india.html)
+
 ## Where we can help
 
 When we build a website, we set the domain, hosting and email up in your name and hand over a checklist of logins. If your current site is unclear on any of these points, we can help you check it. See our [website development service](website-development.html) or [contact us](contact.html).
