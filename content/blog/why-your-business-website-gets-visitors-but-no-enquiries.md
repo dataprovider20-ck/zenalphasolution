@@ -1,7 +1,7 @@
 ---
 title: "Visitors but No Enquiries? 10 Fixes for Small Business Websites in India"
 seo_title: "Visitors but No Enquiries? 10 Website Fixes (India)"
-description: "Visitors but no enquiries? Ten common reasons small business websites in India get no leads, with practical fixes, a WhatsApp link setup and a simple way to track results."
+description: "Visitors but no enquiries? Ten common reasons small business websites in India get no leads, with practical fixes and a simple way to track results."
 date: 2026-12-02
 image: images/website-visitors-no-enquiries-fixes.webp
 image_alt: "Ten fixes for a business website that gets visitors but no enquiries, including a clear call to action and WhatsApp button"

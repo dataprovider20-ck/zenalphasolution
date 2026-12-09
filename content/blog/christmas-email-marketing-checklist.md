@@ -1,9 +1,9 @@
 ---
 title: "Christmas Marketing Checklist: Email Campaigns That Reach the Inbox"
 seo_title: "Christmas Marketing Checklist: Email Campaigns for Businesses"
-description: "A practical Christmas marketing checklist for email: list preparation, sending volume, UK and US timing, subject lines, a one-page summary and post-Christmas emails."
+description: "Christmas email marketing checklist: list prep, sending volume, UK and US timing, subject lines, a one-page summary and post-Christmas emails."
 date: 2026-11-11
-updated: 2026-12-06
+updated: 2026-12-09
 image: images/bulk-email-2.webp
 image_alt: "Laptop showing a holiday email campaign being scheduled"
 summary: "A step-by-step checklist for planning Christmas email campaigns that reach the inbox, from list preparation to January follow-ups."

@@ -1,7 +1,7 @@
 ---
 title: "How to Get More Google Reviews for Your Business in India (Without Breaking the Rules)"
 seo_title: "How to Get More Google Reviews: A Simple Plan for India"
-description: "How to get more Google reviews for a local business in India: find your review link, ask every customer, use a QR code or WhatsApp, reply well and avoid rule breaks."
+description: "How to get more Google reviews for a local business in India: find your review link, ask every customer, use a QR code or WhatsApp, and reply well."
 date: 2026-12-06
 image: images/google-reviews-for-local-business-india.webp
 image_alt: "Four steps to get more Google reviews: get your link, ask kindly, make it easy and reply"

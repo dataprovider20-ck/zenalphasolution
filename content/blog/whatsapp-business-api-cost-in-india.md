@@ -95,3 +95,5 @@ Check Meta's official WhatsApp Business pricing page and ask your provider for a
 ## Where we can help
 
 We set up the [WhatsApp Business API](bulk-whatsapp.html) for Indian businesses, including templates, opt-in, shared inboxes and chatbot flows, and we explain every cost line before you sign. If you are in the capital, see our page for [WhatsApp Business API in Delhi](bulk-whatsapp-service-in-delhi.html), or read [what the WhatsApp Business API is and how to get started](whatsapp-business-api-for-business.html).
+
+If you want to see how the API works for a specific sector, read our guides for [clinics and hospitals](whatsapp-business-api-for-clinics-and-hospitals.html), [real estate](whatsapp-business-api-for-real-estate-india.html) and [schools and coaching institutes](whatsapp-business-api-for-schools-and-coaching-institutes.html).
