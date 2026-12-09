@@ -153,4 +153,4 @@ Yes. The domain, hosting account and website files should belong to you or your 
 
 ## Where we can help
 
-If you would like a clear, itemised proposal, our [website development](website-development.html) team can scope your site and tell you honestly what you need and what can wait. [Contact us](contact.html) with a few lines about your business and we will respond with the next steps.
+If you would like a clear, itemised proposal, our [website development](website-development.html) team can scope your site and tell you honestly what you need and what can wait. [Contact us](contact.html) with a few lines about your business and we will respond with the next steps. If your business is in Delhi, see how we approach [website development in Delhi](website-development-in-delhi.html).

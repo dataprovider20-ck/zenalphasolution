@@ -104,3 +104,5 @@ It depends on how complete your documents are and how busy the operator is. Case
 You can register directly on a portal, but many small businesses prefer to work through their SMS provider, who handles the paperwork and knows what reviewers expect. Whichever way you go, the Entity ID belongs to your business, so keep a copy of it and the approved templates.
 
 If you want to see how this fits into a full campaign setup, our [bulk SMS service page](bulk-sms-service-for-business-india.html) explains how we approach it. And if you are also planning WhatsApp messaging, read [what the WhatsApp Business API costs in India](whatsapp-business-api-cost-in-india.html) so you can compare the two channels properly.
+
+If your business is in Delhi NCR, read our [checklist for choosing a bulk SMS service provider in Delhi NCR](bulk-sms-provider-delhi-ncr.html) before you pay anyone. It covers DLT help, pricing questions and what to ask in writing.

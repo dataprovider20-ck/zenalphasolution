@@ -104,4 +104,4 @@ In India, bulk SMS has its own rules, including DLT registration of your sender 
 
 ## When to ask for help
 
-If DNS settings make you nervous, or your campaigns already have a spam problem, a careful review usually finds the cause in one sitting. Our [bulk email service](bulk-email.html) includes domain authentication with SPF, DKIM and DMARC, list hygiene and sending setup, so your first campaign starts from a clean position. [Contact us](contact.html) and tell us which platform you use. We will tell you what is missing.
+If DNS settings make you nervous, or your campaigns already have a spam problem, a careful review usually finds the cause in one sitting. Our [bulk email service](bulk-email.html) includes domain authentication with SPF, DKIM and DMARC, list hygiene and sending setup, so your first campaign starts from a clean position. [Contact us](contact.html) and tell us which platform you use. We will tell you what is missing. For businesses in the capital, the same setup is part of our [bulk email service in Delhi](bulk-email-service-in-delhi.html).
